@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact The Just One Project">
+
+    <title>Contact | The Just One Project</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=League+Spartan:wght@400;500;600;700&family=Momo+Trust+Display&display=swap" rel="stylesheet">
+
+        <!--Bootstrap-->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles/styles.css">
+</head>
+
+<body id="top" class="d-flex flex-column min-vh-100">
+
+    <a class="visually-hidden-focusable" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/images/logo.png" alt="The Just One Project">
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNav"
+                        aria-controls="mainNav"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="programs.html">Programs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="faq.html">FAQ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-brand" href="get-involved.html">Get Involved</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!--Main-->
+    <main id="main-content" class="flex-grow-1">
+        <section class="container py-5">
+            <div class="row g-4 align-items-start">
+
+                <!-- Left Column: Title & Contact Details -->
+                <div class="col-lg-5">
+                    <div class="p-4 rounded-4 bg-accent border mb-4">
+                        <h1 class="mb-0">Contact Us</h1>
+                    </div>
+
+                    <div class="p-4 rounded-4 bg-accent border">
+                        <h2 class="h4 mb-3">Get in Touch</h2>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-3">
+                                <strong>Call Hours:</strong><br>
+                               Monday through Friday, 8:30 AM – 2 PM.
+                            </li>
+                            <li class="mb-3">
+                                <strong>Email:</strong><br>
+                                <a href="mailto:info@thejustoneproject.org" class="text-dark">info@thejustoneproject.org</a>
+                            </li>
+                            <li class="mb-3">
+                                <strong>Phone #:</strong><br>
+                                <a href="tel:+17024622253" class="text-dark">702-462-2253</a>
+                            </li>
+                            <li>
+                                <strong>Address:</strong><br>
+                                1401 N Decatur Blvd Ste 34<br>
+                                Las Vegas, NV 89108
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column: Message Form & Embedded Map -->
+                <div class="col-lg-7">
+                    <div class="p-4 p-md-5 rounded-4 bg-accent border mb-4">
+                        <h2 class="h3 mb-4">Send us a message</h2>
+                        <form action="#" method="post">
+                            <div class="mb-3">
+                                <label for="contactName" class="form-label fw-semibold">Your Name</label>
+                                <input type="text" class="form-control" id="contactName" name="name" required>
+                            </div>
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label for="contactPhone" class="form-label fw-semibold">Phone #</label>
+                                    <input type="tel" class="form-control" id="contactPhone" name="phone">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactEmail" class="form-label fw-semibold">Email</label>
+                                    <input type="email" class="form-control" id="contactEmail" name="email" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="contactMessage" class="form-label fw-semibold">Your Message</label>
+                                <textarea class="form-control" id="contactMessage" name="message" rows="4" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-brand px-4 py-2">Send Message</button>
+                        </form>
+                    </div>
+
+                    <!-- Embedded Map -->
+                    <div class="rounded-4 overflow-hidden border">
+                        <div class="ratio ratio-16x9">
+                            <iframe 
+                                src="https://maps.google.com/maps?q=1401%20N%20Decatur%20Blvd%20Ste%2034%20Las%20Vegas%20NV%2089108&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                                title="Map showing The Just One Project location at 1401 N Decatur Blvd Ste 34, Las Vegas, NV 89108"
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-4 footer-contact">
+                    <h2>The Just One Project</h2>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=1401+N+Decatur+Blvd+Ste+34+Las+Vegas+NV+89108" target="_blank" rel="noopener">
+                        1401 N Decatur Blvd Ste 34<br>
+                        Las Vegas, NV 89108
+                    </a>
+
+                    <a href="tel:+17024622253">702-462-2253</a>
+
+                    <a href="mailto:info@thejustoneproject.org">
+                        info@thejustoneproject.org
+                    </a>
+                </div>
+
+                <div class="col-md-4">
+                    <h2>Connect With Us</h2>
+                    <ul>
+                        <li><a href="https://www.facebook.com/thejustoneprojectlv/" target="_blank">Facebook</a></li>
+                        <li><a href="https://www.instagram.com/thejustoneprojectlv/" target="_blank">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h2>Quick Links</h2>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="https://thejustoneproject.org/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a class="btn btn-outline-light" href="#top">Back to top &uarr;</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/script.js"></script>
+
+</body>
+</html>
