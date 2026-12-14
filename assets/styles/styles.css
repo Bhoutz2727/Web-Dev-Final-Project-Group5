@@ -80,7 +80,6 @@ h2, h3, h4, h5, h6 {
     background-color: var(--color_contrast);
     color: var(--color_background);
     padding: 40px 0;
-    text-align: center;
 }
 
 .site-footer h2 {
