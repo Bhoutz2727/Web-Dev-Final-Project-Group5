@@ -12,8 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=League+Spartan:wght@400;500;600;700&family=Momo+Trust+Display&display=swap" rel="stylesheet">
 
-        <!--Bootstrap-->
-
+    <!--Bootstrap-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/styles/styles.css">
 </head>
@@ -24,9 +23,9 @@
 
     <header class="site-header">
         <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
-            <div class="container">
+            <div class="container flex-column">
 
-                <a class="navbar-brand" href="index.html">
+                <a class="navbar-brand me-0 mb-3" href="index.html">
                     <img src="assets/images/logo.png" alt="The Just One Project">
                 </a>
 
@@ -37,9 +36,8 @@
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
-
-                <div class="collapse navbar-collapse" id="mainNav">
-                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                <div class="collapse navbar-collapse w-100" id="mainNav">
+                    <ul class="navbar-nav mx-auto align-items-center gap-lg-4">
                         <li class="nav-item">
                             <a class="nav-link" href="about.html">About</a>
                         </li>
@@ -66,17 +64,75 @@
     <main id="main-content" class="flex-grow-1">
         <section class="container py-5">
 
-            <h1>Home</h1>
+            <h1 class="mb-4">Home</h1>
             <!--Main Content-->
 
-            <!--Placeholder Tags-->
-            <ul>
-                <li><span>Food Assistance</span></li>
-                <li><span>Get supportive services</span></li>
-                <li><span>Volunteer with us</span></li>
-            </ul>
+            <h2 class="h3 text-center mb-3">Creating Access. Closing the Gap.</h2>
+            <p class="text-center mb-5">
+                Connecting individuals and families across Southern Nevada with fresh food,
+                essential resources, and a supportive community.
+            </p>
 
-            <span>Increasing Access to Fresh Food</span>
+            <!-- Top Row: Three Side-by-Side Boxes -->
+            <div class="row g-4 mb-4">
+                <!-- Box 1: Get Food Assistance -->
+                <div class="col-lg-4">
+                    <div class="p-4 rounded-4 bg-accent border h-100 d-flex flex-column justify-content-between position-relative">
+                        <div>
+                            <h2 class="h3 mb-3">Get Food Assistance</h2>
+                            <p class="mb-4">Find fresh groceries, nutritious meals, and no-cost food programs near you.</p>
+                        </div>
+
+                        <a href="programs.html" class="btn btn-brand py-2 stretched-link">Explore food programs</a>
+                    </div>
+                </div>
+
+                <!-- Box 2: Get Supportive Services -->
+                <div class="col-lg-4">
+                    <div class="p-4 rounded-4 bg-accent border h-100 d-flex flex-column justify-content-between position-relative">
+                        <div>
+                            <h2 class="h3 mb-3">Get Supportive Services</h2>
+                            <p class="mb-4">Discover resources for housing, family support, and greater stability.</p>
+                        </div>
+
+                        <a href="programs.html" class="btn btn-brand py-2 stretched-link">Explore support programs</a>
+                    </div>
+                </div>
+
+                <!-- Box 3: Volunteer With Us -->
+                <div class="col-lg-4">
+                    <div class="p-4 rounded-4 bg-accent border h-100 d-flex flex-column justify-content-between position-relative">
+                        <div>
+                            <h2 class="h3 mb-3">Volunteer With Us</h2>
+                            <p class="mb-4">Give your time and help make a difference in our community.</p>
+                        </div>
+
+                        <a href="get-involved.html" class="btn btn-brand py-2 stretched-link">Get involved</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row: Impact Statistics -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="p-4 p-md-5 rounded-4 bg-brand border text-center">
+                        <h2 class="h3 mb-2">Increasing Access to Fresh Food</h2>
+                        <p class="mb-4">Our impact in Southern Nevada in 2025</p>
+
+                        <div class="row g-4">
+                            <div class="col-sm-6">
+                                <h3 class="h2 mb-2">444,765</h3>
+                                <p class="mb-0">Clients served</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <h3 class="h2 mb-2">6,322,113</h3>
+                                <p class="mb-0">Pounds of groceries distributed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </section>
     </main>
 
@@ -104,7 +160,6 @@
                     <ul>
                         <li><a href="https://www.facebook.com/thejustoneprojectlv/" target="_blank">Facebook</a></li>
                         <li><a href="https://www.instagram.com/thejustoneprojectlv/" target="_blank">Instagram</a></li>
-                        <li><a href="https://thejustoneproject.org/" target="_blank">thejustoneproject.org</a></li>
                     </ul>
                 </div>
 
