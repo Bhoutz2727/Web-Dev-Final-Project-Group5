@@ -43,6 +43,14 @@ main img{
     border-radius: 12px;
 }
 
+main img.home-img {
+    width: 100%;
+    max-width: 100%;
+    height: 12em;
+    object-fit: cover;
+    object-position: center;
+}
+
 .site-header {
     background-color: var(--color_background);
     border-bottom: 1px solid #e5e5e5;
@@ -209,6 +217,9 @@ main img{
         justify-content: space-between;
         align-items: center;
     }
+    main img.home-img {
+        height: 18em;
+    }
 }
 
 @media (min-width: 992px) {
@@ -219,5 +230,8 @@ main img{
     .navbar .btn-brand {
         width: auto;
         margin-top: 0;
+    }
+    main img.home-img {
+        height: 25em;
     }
 }
